@@ -1,0 +1,28 @@
+{
+  "offset": 385759210,
+  "wallpapers": [
+    {
+      "id": "tg_AgACAgQAAxkBAAN4aaXl8kqEJ1a_JuQAATeBL7Pa7PRWAALhDWsbTtAxUZo7KYkAAQPKhAEAAwIAA3kAAzoE",
+      "title": "Untitled",
+      "category": "Motivation",
+      "url": "/api/telegram/file/AgACAgQAAxkBAAN4aaXl8kqEJ1a_JuQAATeBL7Pa7PRWAALhDWsbTtAxUZo7KYkAAQPKhAEAAwIAA3kAAzoE"
+    },
+    {
+      "id": "tg_AgACAgQAAxkBAAMbaaXb5JfyvGPhg-MJMvlOg-kU_EMAApcNaxvJAjBR0BjS32vPjpsBAAMCAAN5AAM6BA",
+      "title": "Untitled",
+      "category": "Bible Verses",
+      "url": "/api/telegram/file/AgACAgQAAxkBAAMbaaXb5JfyvGPhg-MJMvlOg-kU_EMAApcNaxvJAjBR0BjS32vPjpsBAAMCAAN5AAM6BA"
+    }
+  ],
+  "ringtones": [
+    {
+      "id": "tg_CQACAgQAAxkBAAOBaaXnWOcPmzEAAY7S7--HZ2sNcv8LAAKyHgACTtAxUfZQ7SYUo215OgQ",
+      "title": "Untitled",
+      "artist": "\nየዜማ Tube @Yezema_Tube.mp3",
+      "duration": "11:26",
+      "url": "/api/telegram/file/CQACAgQAAxkBAAOBaaXnWOcPmzEAAY7S7--HZ2sNcv8LAAKyHgACTtAxUfZQ7SYUo215OgQ",
+      "category": "Worship",
+      "coverUrl": "https://picsum.photos/seed/tg-audio/300/300"
+    }
+  ]
+}
